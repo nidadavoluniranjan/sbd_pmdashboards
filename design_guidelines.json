@@ -1,0 +1,74 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "typography": {
+    "heading_font": "Chivo",
+    "body_font": "IBM Plex Sans",
+    "mono_font": "JetBrains Mono",
+    "hierarchy": {
+      "h1": "text-4xl tracking-tight font-bold text-gray-900",
+      "h2": "text-2xl tracking-tight font-semibold text-gray-900",
+      "h3": "text-lg tracking-tight font-medium text-gray-800",
+      "h4": "text-sm tracking-[0.2em] uppercase font-bold text-gray-500",
+      "body": "text-sm leading-relaxed text-gray-600",
+      "mono_data": "font-mono text-xs tracking-wider text-gray-700"
+    }
+  },
+  "colors": {
+    "background": "#F9FAFB",
+    "surface_primary": "#FFFFFF",
+    "surface_secondary": "#F3F4F6",
+    "border": "#E5E7EB",
+    "text_primary": "#0A0A0A",
+    "text_secondary": "#4B5563",
+    "primary": "#000000",
+    "primary_foreground": "#FFFFFF",
+    "accent_blue": "#002FA7",
+    "accent_red": "#DC2626",
+    "accent_green": "#16A34A",
+    "accent_yellow": "#F59E0B",
+    "chart_palettes": [
+      "#000000",
+      "#002FA7",
+      "#4B5563",
+      "#9CA3AF",
+      "#E5E7EB"
+    ]
+  },
+  "spacing": {
+    "dashboard_grid_gap": "gap-4 md:gap-6",
+    "card_padding": "p-6",
+    "section_padding": "py-12 px-6",
+    "container_max_width": "max-w-[1600px] mx-auto"
+  },
+  "layout": {
+    "strategy": "The Control Room Grid",
+    "grid_pattern": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4",
+    "sidebar": "w-64 fixed left-0 top-0 h-screen border-r border-gray-200 bg-white z-40",
+    "main_content": "ml-64 min-h-screen bg-gray-50",
+    "bento_spans": {
+      "summary_metric": "col-span-1",
+      "primary_chart": "col-span-2 row-span-2 lg:col-span-3",
+      "feed_list": "col-span-1 row-span-2"
+    }
+  },
+  "components": {
+    "surfaces": "Flat solid backgrounds. 1px border (border-gray-200). Sharp edges or max 6px border-radius (rounded-md). No soft shadows; rely entirely on borders for definition.",
+    "header": "Sticky top header with glassmorphism: backdrop-blur-xl bg-white/70. 1px bottom border (border-gray-200). z-index 50.",
+    "tables": "Dense Shadcn tables. Use JetBrains Mono for numeric columns (salaries, hours, story points). Align text-left for strings, text-right for numbers. 1px bottom border on rows.",
+    "buttons": "Square or rounded-sm, solid black for primary CTA, white with 1px border for secondary.",
+    "charts": "Shadcn charts or Recharts. Minimal axis lines. High contrast tooltips. Use solid colors from chart_palettes.",
+    "filters": "Global sticky filter bar below header (Date range, Department, Status). Use Shadcn Select and DatePicker."
+  },
+  "motion": {
+    "hover": "Subtle background shifts (e.g., hover:bg-gray-50). Do not use aggressive scaling. Text color must have high contrast on hover.",
+    "transition": "transition-colors duration-200 ease-in-out"
+  },
+  "accessibility": {
+    "contrast": "APCA standard compliant. Never use grey text on grey background. Black text on white/grey.",
+    "data_testid_requirement": "CRITICAL: All interactive and key informational elements MUST include a data-testid attribute. Use kebab-case, role-based naming (e.g., data-testid='sidebar-nav-link-dashboard', data-testid='metric-card-total-cost')."
+  },
+  "icons": "lucide-react",
+  "image_urls": [],
+  "instructions_to_main_agent": "1. Set up the layout with a fixed sidebar and a main content area. 2. Implement the 'Control Room' grid for the dashboard using tight gaps and bento-box spans. 3. Use Shadcn components for tables, charts, dropdowns, and date pickers. 4. Font setup: Chivo for headings, IBM Plex Sans for body text, JetBrains Mono for numbers. 5. Integrate mock data for Executive Overview, Resource Cost, JIRA tracking, and timelines. 6. Apply strictly light theme, Swiss & High-Contrast styling. Avoid purple, teal, and heavy gradients. 7. Add `data-testid` to every interactive element, card, and table row."
+}
